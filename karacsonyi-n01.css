@@ -1,0 +1,15 @@
+/* I. Nagy Házi Karácsonyi Darts Bajnokság */
+:root { color-scheme: dark; --bs-body-bg:#0a2017; --bs-body-color:#fff8e7; --bs-primary:#a51e32; --bs-border-color:#b79550; --bs-link-color:#ffe19a; --bs-link-hover-color:#fff; }
+html, body { background: radial-gradient(ellipse at top,#234e36,#091a12 70%) fixed !important; color:#fff8e7 !important; font-family: system-ui, sans-serif; }
+body { background-image: radial-gradient(circle, #ffffff35 1px, transparent 2px), radial-gradient(ellipse at top,#234e36,#091a12 70%) !important; background-size: 41px 43px, cover !important; }
+h1,h2,h3,h4 { color:#ffe19a !important; text-shadow:0 2px 6px #0009; }
+a { color:#ffe19a; }
+header, nav, .navbar, .card-header, .panel-heading { background:linear-gradient(120deg,#650b19,#a51e32,#650b19) !important; color:#fff8e7 !important; border-bottom:2px solid #d5b66b !important; }
+.card,.panel,.modal-content,.list-group-item,.dropdown-menu { background:#122c20 !important; color:#fff8e7 !important; border:1px solid #b79550 !important; border-radius:8px; }
+table,.table { color:#fff8e7 !important; --bs-table-bg:#142e23; --bs-table-color:#fff8e7; --bs-table-striped-bg:#1e3c2b; --bs-table-striped-color:#fff8e7; }
+th,.table th { background:#731321 !important; color:#ffe19a !important; }
+td,.table td { background:#142e23; color:#fff8e7; border-color:#967a40 !important; }
+button,.btn,input[type=button],input[type=submit] { background:linear-gradient(#a51e32,#690d1b) !important; color:#fff8e7 !important; border:1px solid #d5b66b !important; border-radius:6px; }
+button:hover,.btn:hover { filter:brightness(1.2); }
+input:not([type=checkbox]):not([type=radio]),select,textarea { background:#10251b; color:#fff8e7; border-color:#b79550; }
+:focus-visible { outline:3px solid #ffe19a; outline-offset:2px; }
