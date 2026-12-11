@@ -1,0 +1,40 @@
+/* N01 Christmas V3 — conservative, readable light theme */
+html { color-scheme: light; background: #e7eee6; }
+body {
+  background-color: #e7eee6 !important;
+  background-image: radial-gradient(circle at 20% 20%, #ffffffa0 1px, transparent 2px), linear-gradient(145deg,#d9e7dc,#f7f3e8 55%,#dce8df) !important;
+  background-size: 32px 32px, 100% 100% !important;
+  background-attachment: fixed !important;
+  color: #141414 !important;
+}
+/* Keep original sizing, placement and result indicators. */
+:root {
+  --bs-body-color: #141414;
+  --bs-body-bg: #f9f7ef;
+  --bs-border-color: #c5b584;
+  --bs-table-color: #141414;
+  --bs-table-bg: #fffdf6;
+}
+h1,h2,h3 { color: #153c2b; text-shadow: none; }
+table { border-color: #b6a477 !important; }
+td, th {
+  color: #111 !important;
+  background-color: #fffdf6 !important;
+  background-image: none !important;
+  border-color: #c9c1aa !important;
+  text-shadow: none !important;
+  font-variant-numeric: tabular-nums;
+}
+th { background-color: #e5eee3 !important; border-bottom-color: #a98644 !important; }
+td *, th * { color: #111 !important; text-shadow: none !important; }
+/* Explicit score classes: pair black ink with a light background. */
+:is(.score,.points,.score-value,.player-score,.match-score,.leg-score,.set-score,.score_value,.player_score,.match_score) {
+  color: #111 !important; background: #fffdf6 !important;
+  text-shadow: none !important; font-variant-numeric: tabular-nums;
+}
+:is(.score,.points,.score-value,.player-score,.match-score,.leg-score,.set-score,.score_value,.player_score,.match_score) * { color: #111 !important; text-shadow: none !important; }
+.card,.panel,.modal-content { border-color: #b7a16b !important; }
+.card-header,.panel-heading { background: #e5eee3 !important; color: #153c2b !important; border-bottom: 2px solid #b39753 !important; }
+button,.btn { border-color: #b39753 !important; }
+/* Decorative frame only, no overlays or inserted text. */
+body { box-shadow: inset 0 5px #842c37, inset 0 8px #c4a05b; }
